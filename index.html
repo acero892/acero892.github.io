@@ -290,8 +290,13 @@
                 <a href="mailto:olgermarin@gmail.com" class="email-direct">olgermarin@gmail.com</a>
             </div>
 
-            <!-- Formulario directo -->
-            <form action="https://formspree.io/f/xbjnqpyz" method="POST">
+            <!-- Formulario con FormSubmit habilitado -->
+            <form action="https://formsubmit.co/olgermarin@gmail.com" method="POST">
+                <!-- Desactiva el captcha visual de FormSubmit -->
+                <input type="hidden" name="_captcha" value="false">
+                <!-- Asunto del correo que recibirás -->
+                <input type="hidden" name="_subject" value="Nuevo contacto desde tu sitio Web de IA">
+                
                 <input type="text" name="name" placeholder="Tu Nombre o Empresa" required>
                 <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
                 <textarea name="message" rows="4" placeholder="Cuéntame brevemente sobre tu proyecto o necesidades de datos..." required></textarea>
