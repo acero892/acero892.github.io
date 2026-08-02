@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios de Entrenamiento de Modelos de IA & MLOps</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --text-light: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h3 {
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card ul li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .card ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .contact-section {
+            background: var(--card-bg);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Encabezado Principal -->
+        <header>
+            <h1>Soluciones & Entrenamiento de IA</h1>
+            <p>Personalización de modelos de machine learning, fine-tuning y despliegue a medida.</p>
+        </header>
+
+        <!-- Sección de Servicios -->
+        <div class="grid">
+            <div class="card">
+                <h3>Ajuste Fino de LLMs (Fine-Tuning)</h3>
+                <ul>
+                    <li>Adaptación de modelos open-source (Llama, Mistral)</li>
+                    <li>Entrenamiento con datos corporativos privados</li>
+                    <li>Sistemas de consulta y automatización</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Visión por Computadora</h3>
+                <ul>
+                    <li>Entrenamiento de modelos de detección de objetos</li>
+                    <li>Clasificación de imágenes e inspección automatizada</li>
+                    <li>Optimización para entornos locales o nube</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Analítica Predictiva & MLOps</h3>
+                <ul>
+                    <li>Modelos predictivos en datos tabulares/series temporales</li>
+                    <li>Automatización de pipelines de datos y re-entrenamiento</li>
+                    <li>Despliegue de APIs de alto rendimiento</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Llamado a la Acción / Contacto -->
+        <div class="contact-section">
+            <h2>¿Tienes un proyecto o necesitas entrenar un modelo personalizado?</h2>
+            <p>Escríbeme para evaluar tus requisitos de datos y definir la arquitectura adecuada.</p>
+            <a href="mailto:tu-correo@ejemplo.com" class="btn">Solicitar Consulta</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 - Servicios de Inteligencia Artificial & MLOps</p>
+        </footer>
+    </div>
+
+</body>
+</html>
