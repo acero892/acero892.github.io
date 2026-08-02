@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Olger Marín | AI & Machine Learning Engineer</title>
+    <title>Olger Marín | Soluciones de Inteligencia Artificial para Empresas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -38,6 +38,18 @@
             margin: 0 auto;
         }
 
+        /* Estilo para el Logo */
+        .logo-container {
+            margin-bottom: 25px;
+        }
+
+        .brand-logo {
+            max-width: 220px;
+            height: auto;
+            display: block;
+            filter: drop-shadow(0 4px 12px var(--accent-glow));
+        }
+
         /* Badge Superior */
         .badge {
             display: inline-block;
@@ -54,7 +66,7 @@
         /* Hero Header */
         header {
             text-align: left;
-            padding: 40px 0 60px 0;
+            padding: 20px 0 60px 0;
             border-bottom: 1px solid var(--card-border);
             margin-bottom: 50px;
         }
@@ -72,7 +84,7 @@
         header p {
             font-size: 1.25rem;
             color: var(--text-muted);
-            max-width: 650px;
+            max-width: 700px;
             font-weight: 300;
         }
 
@@ -119,9 +131,17 @@
 
         .card h3 {
             color: var(--text-main);
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             font-size: 1.25rem;
             font-weight: 600;
+        }
+
+        .card-subtitle {
+            color: var(--accent-blue);
+            font-size: 0.85rem;
+            font-family: 'JetBrains Mono', monospace;
+            margin-bottom: 15px;
+            display: block;
         }
 
         .card ul {
@@ -144,84 +164,68 @@
             font-size: 1.1rem;
         }
 
-        /* Form / Contact Box */
+        /* Banner de Beneficios */
+        .value-banner {
+            background: rgba(17, 24, 39, 0.6);
+            border: 1px dashed var(--card-border);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 60px;
+        }
+
+        .value-banner h3 {
+            font-size: 1.2rem;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+
+        .value-banner p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Contact Box Direct */
         .contact-box {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 16px;
-            padding: 40px;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            align-items: start;
+            padding: 50px 40px;
+            text-align: center;
         }
 
-        @media (max-width: 768px) {
-            .contact-box {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .contact-info h2 {
-            font-size: 1.8rem;
+        .contact-box h2 {
+            font-size: 2rem;
             margin-bottom: 15px;
         }
 
-        .contact-info p {
+        .contact-box p {
             color: var(--text-muted);
-            margin-bottom: 25px;
-            font-size: 0.95rem;
+            max-width: 580px;
+            margin: 0 auto 30px auto;
+            font-size: 1.05rem;
         }
 
-        .email-direct {
-            font-family: 'JetBrains Mono', monospace;
+        .email-card {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
             background: #090d16;
-            padding: 12px 16px;
-            border-radius: 8px;
-            border: 1px solid var(--card-border);
+            padding: 16px 28px;
+            border-radius: 10px;
+            border: 1px solid var(--accent-blue);
             color: var(--accent-blue);
-            display: inline-block;
-            font-size: 0.9rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 600;
             text-decoration: none;
+            box-shadow: 0 4px 20px var(--accent-glow);
+            transition: all 0.2s ease;
         }
 
-        /* Form Controls */
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        input, textarea {
-            width: 100%;
-            background: #090d16;
-            border: 1px solid var(--card-border);
-            color: var(--text-main);
-            padding: 12px 16px;
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 0.95rem;
-            outline: none;
-            transition: border-color 0.2s;
-        }
-
-        input:focus, textarea:focus {
-            border-color: var(--accent-blue);
-        }
-
-        .btn-submit {
+        .email-card:hover {
             background: var(--accent-blue);
             color: #000;
-            font-weight: 600;
-            padding: 14px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: opacity 0.2s;
-        }
-
-        .btn-submit:hover {
-            opacity: 0.9;
+            transform: scale(1.02);
         }
 
         footer {
@@ -240,73 +244,69 @@
         
         <!-- Header -->
         <header>
-            <span class="badge">● DISPONIBLE PARA PROYECTOS & CONSULTORÍA</span>
-            <h1>Ingeniería y Entrenamiento de Modelos de IA</h1>
-            <p>Especialista en desarrollo, fine-tuning y despliegue de arquitectura de Inteligencia Artificial para soluciones empresariales complejas.</p>
+            <div class="logo-container">
+                <img src="https://raw.githubusercontent.com/acero892/acero892.github.io/refs/heads/main/logo.png" alt="OlgAty Software Logo" class="brand-logo">
+            </div>
+            <span class="badge">● CONSULTORÍA & DESARROLLO DE IA</span>
+            <h1>Convierte los datos de tu negocio en Inteligencia Artificial a medida</h1>
+            <p>Ayudamos a empresas y emprendedores a automatizar procesos, analizar información clave y crear herramientas de IA adaptadas al 100% a sus necesidades específicas.</p>
         </header>
 
-        <!-- Servicios -->
-        <h2 class="section-title">Especialidades Técnicas</h2>
+        <!-- Bloque Explicativo Breve -->
+        <div class="value-banner">
+            <h3>¿Qué significa "entrenar un modelo de IA" para tu negocio?</h3>
+            <p>En lugar de usar herramientas genéricas que no conocen tu empresa, entrenar un modelo significa <strong>enseñarle a una Inteligencia Artificial a entender tus propios archivos, productos, imágenes o datos históricos</strong> de forma 100% privada y segura.</p>
+        </div>
+
+        <!-- Servicios / Lo que puedes lograr -->
+        <h2 class="section-title">¿Qué podemos construir juntos?</h2>
         <div class="grid">
             
             <div class="card">
-                <h3>Ajuste Fino de LLMs (Fine-Tuning)</h3>
+                <h3>Asistentes e IA con tus Propios Datos</h3>
+                <span class="card-subtitle">IA Basada en Conocimiento Interno</span>
                 <ul>
-                    <li>Adaptación de modelos open-source (Llama 3, Mistral, Qwen)</li>
-                    <li>Entrenamiento especializado con datos corporativos privados</li>
-                    <li>Optimizaciones LoRA / QLoRA para reducción de recursos</li>
+                    <li>Crea un chatbot experto que responde según tus manuales, PDFs o documentos corporativos.</li>
+                    <li>Automatiza la atención a clientes con respuestas precisas de tu catálogo o servicios.</li>
+                    <li>Garantiza total privacidad: tus datos nunca salen de tu entorno ni se comparten con terceros.</li>
                 </ul>
             </div>
 
             <div class="card">
-                <h3>Visión por Computadora</h3>
+                <h3>Análisis de Imágenes y Video</h3>
+                <span class="card-subtitle">Visión Automatizada</span>
                 <ul>
-                    <li>Entrenamiento de arquitectura YOLO para detección de objetos</li>
-                    <li>Clasificación de imágenes e inspección industrial de calidad</li>
-                    <li>Despliegue e inferencia optimizada Edge / Cloud</li>
+                    <li>Detecta defectos en productos de una línea de producción automáticamente.</li>
+                    <li>Reconoce y clasifica objetos, productos o inventario a través de cámaras o fotos.</li>
+                    <li>Ahorra horas de trabajo manual en tareas de inspección o supervisión visual.</li>
                 </ul>
             </div>
 
             <div class="card">
-                <h3>Analítica Predictiva & MLOps</h3>
+                <h3>Predicción y Análisis Inteligente</h3>
+                <span class="card-subtitle">Modelos Predictivos de Negocio</span>
                 <ul>
-                    <li>Modelos predictivos sobre series temporales y datos tabulares</li>
-                    <li>Automatización de pipelines de datos y re-entrenamiento continuo</li>
-                    <li>Despliegue de APIs REST/gRPC de alto rendimiento con vLLM o FastAPI</li>
+                    <li>Anticipa la demanda de productos o ventas basándote en tu historial de datos.</li>
+                    <li>Identifica patrones de comportamiento en tus clientes para evitar cancelaciones.</li>
+                    <li>Convierte tablas de Excel o bases de datos pesadas en proyecciones claras para tomar decisiones.</li>
                 </ul>
             </div>
 
         </div>
 
-        <!-- Contacto -->
-        <h2 class="section-title">Iniciar una Consulta</h2>
+        <!-- Contacto Directo -->
+        <h2 class="section-title">Contacto Directo</h2>
         <div class="contact-box">
+            <h2>¿Tienes una idea o un problema que quieras automatizar?</h2>
+            <p>No necesitas conocimientos técnicos previos. Cuéntame qué hace tu empresa o qué proceso te gustaría mejorar y evaluamos la solución ideal para ti.</p>
             
-            <div class="contact-info">
-                <h2>¿Tienes un proyecto en mente?</h2>
-                <p>Evalúo tus conjuntos de datos e infraestructura para estructurar un plan de entrenamiento de IA eficiente y a la medida de tu negocio.</p>
-                
-                <p style="margin-bottom: 8px; font-weight: 600;">Contacto Directo:</p>
-                <a href="mailto:olgermarin@gmail.com" class="email-direct">olgermarin@gmail.com</a>
-            </div>
-
-            <!-- Formulario con FormSubmit habilitado -->
-            <form action="https://formsubmit.co/olgermarin@gmail.com" method="POST">
-                <!-- Desactiva el captcha visual de FormSubmit -->
-                <input type="hidden" name="_captcha" value="false">
-                <!-- Asunto del correo que recibirás -->
-                <input type="hidden" name="_subject" value="Nuevo contacto desde tu sitio Web de IA">
-                
-                <input type="text" name="name" placeholder="Tu Nombre o Empresa" required>
-                <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
-                <textarea name="message" rows="4" placeholder="Cuéntame brevemente sobre tu proyecto o necesidades de datos..." required></textarea>
-                <button type="submit" class="btn-submit">Enviar Mensaje</button>
-            </form>
-
+            <a href="mailto:olgatysoftware@gmail.com" class="email-card">
+                ✉ olgatysoftware@gmail.com
+            </a>
         </div>
 
         <footer>
-            <p>&copy; 2026 Olger Marín — AI & MLOps Solutions</p>
+            <p>&copy; 2026 OlgAty Software</p>
         </footer>
 
     </div>
